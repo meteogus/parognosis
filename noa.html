@@ -30,15 +30,15 @@ a:hover {
 useroptions = {};
 useroptions.content = [];
             useroptions['content'].push(
-        {   title: "ICON-DWD",
+        {   title: "WRF",
             startingframe: 0,
                     label_interval: 1,
                     labels : fspan(0,156,12) ,
-            prefix : "https://stratus.meteo.noa.gr/data/icon/GR/rain/ICON_3-hrPrecip_GR_",
+            prefix : "https://data.fireweather.eu/nwp/maps/d02/hourly/slp_precip_3h/slp_precip_3h_F",
             extension: ".png",
-            minval: 3,
-            maxval: 96,
-            increment:3,
+            minval: 12,
+            maxval: 84,
+            increment:6,
         });
          useroptions['content'].push(
         {   title: "BOLAM (total)",
