@@ -103,19 +103,31 @@
 <script>
   // URLs εικόνων με τις ώρες
   const images = [
-    { url: "https://data.fireweather.eu/nwp/maps/d02/hourly/slp_precip_3h/slp_precip_3h_F012.png", label: "+12h" },
-    { url: "https://data.fireweather.eu/nwp/maps/d02/hourly/slp_precip_3h/slp_precip_3h_F018.png", label: "+18h" },
-    { url: "https://data.fireweather.eu/nwp/maps/d02/hourly/slp_precip_3h/slp_precip_3h_F024.png", label: "+24h" },
-    { url: "https://data.fireweather.eu/nwp/maps/d02/hourly/slp_precip_3h/slp_precip_3h_F030.png", label: "+30h" },
-    { url: "https://data.fireweather.eu/nwp/maps/d02/hourly/slp_precip_3h/slp_precip_3h_F036.png", label: "+36h" },
-    { url: "https://data.fireweather.eu/nwp/maps/d02/hourly/slp_precip_3h/slp_precip_3h_F042.png", label: "+42h" },
-    { url: "https://data.fireweather.eu/nwp/maps/d02/hourly/slp_precip_3h/slp_precip_3h_F048.png", label: "+48h" },
-    { url: "https://data.fireweather.eu/nwp/maps/d02/hourly/slp_precip_3h/slp_precip_3h_F054.png", label: "+54h" },
-    { url: "https://data.fireweather.eu/nwp/maps/d02/hourly/slp_precip_3h/slp_precip_3h_F060.png", label: "+60h" },
-    { url: "https://data.fireweather.eu/nwp/maps/d02/hourly/slp_precip_3h/slp_precip_3h_F066.png", label: "+66h" },
-    { url: "https://data.fireweather.eu/nwp/maps/d02/hourly/slp_precip_3h/slp_precip_3h_F072.png", label: "+72h" },
-    { url: "https://data.fireweather.eu/nwp/maps/d02/hourly/slp_precip_3h/slp_precip_3h_F078.png", label: "+78h" },
-    { url: "https://data.fireweather.eu/nwp/maps/d02/hourly/slp_precip_3h/slp_precip_3h_F084.png", label: "+84h" }
+{ url: "https://data.fireweather.eu/nwp/maps/d02/hourly/slp_precip_3h/slp_precip_3h_F012.png", label: "+12h" },
+{ url: "https://data.fireweather.eu/nwp/maps/d02/hourly/slp_precip_3h/slp_precip_3h_F015.png", label: "+15h" },
+{ url: "https://data.fireweather.eu/nwp/maps/d02/hourly/slp_precip_3h/slp_precip_3h_F018.png", label: "+18h" },
+{ url: "https://data.fireweather.eu/nwp/maps/d02/hourly/slp_precip_3h/slp_precip_3h_F021.png", label: "+21h" },
+{ url: "https://data.fireweather.eu/nwp/maps/d02/hourly/slp_precip_3h/slp_precip_3h_F024.png", label: "+24h" },
+{ url: "https://data.fireweather.eu/nwp/maps/d02/hourly/slp_precip_3h/slp_precip_3h_F027.png", label: "+27h" },
+{ url: "https://data.fireweather.eu/nwp/maps/d02/hourly/slp_precip_3h/slp_precip_3h_F030.png", label: "+30h" },
+{ url: "https://data.fireweather.eu/nwp/maps/d02/hourly/slp_precip_3h/slp_precip_3h_F033.png", label: "+33h" },
+{ url: "https://data.fireweather.eu/nwp/maps/d02/hourly/slp_precip_3h/slp_precip_3h_F036.png", label: "+36h" },
+{ url: "https://data.fireweather.eu/nwp/maps/d02/hourly/slp_precip_3h/slp_precip_3h_F039.png", label: "+39h" },
+{ url: "https://data.fireweather.eu/nwp/maps/d02/hourly/slp_precip_3h/slp_precip_3h_F042.png", label: "+42h" },
+{ url: "https://data.fireweather.eu/nwp/maps/d02/hourly/slp_precip_3h/slp_precip_3h_F045.png", label: "+45h" },
+{ url: "https://data.fireweather.eu/nwp/maps/d02/hourly/slp_precip_3h/slp_precip_3h_F048.png", label: "+48h" },
+{ url: "https://data.fireweather.eu/nwp/maps/d02/hourly/slp_precip_3h/slp_precip_3h_F051.png", label: "+51h" },
+{ url: "https://data.fireweather.eu/nwp/maps/d02/hourly/slp_precip_3h/slp_precip_3h_F054.png", label: "+54h" },
+{ url: "https://data.fireweather.eu/nwp/maps/d02/hourly/slp_precip_3h/slp_precip_3h_F057.png", label: "+57h" },
+{ url: "https://data.fireweather.eu/nwp/maps/d02/hourly/slp_precip_3h/slp_precip_3h_F060.png", label: "+60h" },
+{ url: "https://data.fireweather.eu/nwp/maps/d02/hourly/slp_precip_3h/slp_precip_3h_F063.png", label: "+63h" },
+{ url: "https://data.fireweather.eu/nwp/maps/d02/hourly/slp_precip_3h/slp_precip_3h_F066.png", label: "+66h" },
+{ url: "https://data.fireweather.eu/nwp/maps/d02/hourly/slp_precip_3h/slp_precip_3h_F069.png", label: "+69h" },
+{ url: "https://data.fireweather.eu/nwp/maps/d02/hourly/slp_precip_3h/slp_precip_3h_F072.png", label: "+72h" },
+{ url: "https://data.fireweather.eu/nwp/maps/d02/hourly/slp_precip_3h/slp_precip_3h_F075.png", label: "+75h" },
+{ url: "https://data.fireweather.eu/nwp/maps/d02/hourly/slp_precip_3h/slp_precip_3h_F078.png", label: "+78h" },
+{ url: "https://data.fireweather.eu/nwp/maps/d02/hourly/slp_precip_3h/slp_precip_3h_F081.png", label: "+81h" },
+{ url: "https://data.fireweather.eu/nwp/maps/d02/hourly/slp_precip_3h/slp_precip_3h_F084.png", label: "+84h" }
   ];
 
   const mainImage = document.getElementById("mainImage");
