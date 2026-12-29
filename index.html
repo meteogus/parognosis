@@ -1000,16 +1000,22 @@ document.getElementById("wetter3img2").src =
   <td colspan="2">
     <div align="center">
       <a href="https://nowcast.meteo.noa.gr/el/radar/" target="_blank">
-        <img
-          src="https://maps.severe-weather.eu/radar/last/radar_dbz_greece_latest.webp"
-          width="100%"
-          style="max-width:1400px; height:auto; display:block;"
-          alt="Greece Radar"
-        />
+        <img id="radar"
+             width="1400"
+             border="0"
+             alt="Radar Greece"
+             style="max-width:100%; height:auto;" />
       </a>
     </div>
+
+    <script>
+      document.getElementById("radar").src =
+        "https://maps.severe-weather.eu/radar/last/radar_dbz_greece_latest.webp?v=" + Date.now();
+    </script>
   </td>
 </tr>
+
+
 
 
 
