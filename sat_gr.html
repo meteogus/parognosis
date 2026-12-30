@@ -130,12 +130,38 @@ table.center {
 
 
 
+
 <!-- LINE 7 -->
-  <tr>
-    <td><a href="https://maps.severe-weather.eu/satellite/last/mtg_greece_rgb_geocolour_latest.webp"class="highslide" onclick="return hs.expand(this)"><img src="https://maps.severe-weather.eu/satellite/last/mtg_greece_rgb_geocolour_latest.webp" width="480" height="400"/></td>
-    <td><a href="https://maps.severe-weather.eu/satellite/last/mtg_greece_ir105_hrfi_latest.webp"class="highslide" onclick="return hs.expand(this)"><img src="https://maps.severe-weather.eu/satellite/last/mtg_greece_ir105_hrfi_latest.webp" width="480" height="400"/></td>
-    <td></td>
-  </tr>
+<tr>
+  <td>
+    <a id="sat1" class="highslide" onclick="return hs.expand(this)">
+      <img id="img1" width="480" height="400"/>
+    </a>
+  </td>
+  <td>
+    <a id="sat2" class="highslide" onclick="return hs.expand(this)">
+      <img id="img2" width="480" height="400"/>
+    </a>
+  </td>
+  <td></td>
+</tr>
+
+<script>
+(function() {
+  var v = Date.now();
+
+  var url1 = "https://maps.severe-weather.eu/satellite/last/mtg_greece_rgb_geocolour_latest.webp?v=" + v;
+  var url2 = "https://maps.severe-weather.eu/satellite/last/mtg_greece_ir105_hrfi_latest.webp?v=" + v;
+
+  document.getElementById("img1").src = url1;
+  document.getElementById("sat1").href = url1;
+
+  document.getElementById("img2").src = url2;
+  document.getElementById("sat2").href = url2;
+})();
+</script>
+
+
 
 </table>
 <br>
