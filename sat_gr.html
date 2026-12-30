@@ -134,20 +134,20 @@ table.center {
 <!-- LINE 7 -->
 <tr>
   <td>
-    <a id="sat1" class="highslide" onclick="return hs.expand(this)">
-      <img id="img1" width="480" height="400"/>
+    <a id="sat1" href="#" class="highslide" onclick="return hs.expand(this)">
+      <img id="img1" width="480" height="400" />
     </a>
   </td>
   <td>
-    <a id="sat2" class="highslide" onclick="return hs.expand(this)">
-      <img id="img2" width="480" height="400"/>
+    <a id="sat2" href="#" class="highslide" onclick="return hs.expand(this)">
+      <img id="img2" width="480" height="400" />
     </a>
   </td>
   <td></td>
 </tr>
 
 <script>
-(function() {
+window.addEventListener("load", function() {
   var v = Date.now();
 
   var url1 = "https://maps.severe-weather.eu/satellite/last/mtg_greece_rgb_geocolour_latest.webp?v=" + v;
@@ -158,9 +158,8 @@ table.center {
 
   document.getElementById("img2").src = url2;
   document.getElementById("sat2").href = url2;
-})();
+});
 </script>
-
 
 
 </table>
