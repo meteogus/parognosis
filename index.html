@@ -1057,7 +1057,7 @@ document.getElementById("wetter3img1").src =
 
 
     <tr>
-      <td><div align="center"><a id="peiraias-link" href="https://meteohellas-weathercams.gr/cam/peiraias/index.php" class="highslide" onclick="return hs.expand(this)"><img id="peiraias-img" src="https://meteohellas-weathercams.gr/cam/peiraias/index.php" width="700" height="450" border="0"></a></div></td>
+      <td><div align="center"><a id="peiraias-link" href="https://meteohellas-weathercams.gr/cam/peiraias/index.php" class="highslide" onclick="return hs.expand(this)"><img src="https://meteohellas-weathercams.gr/cam/peiraias/index.php" width="700" height="450" border="0"></a></div></td>
       <td><div align="center"><a href="https://www.meteology.gr/cam/loutraki/loutraki.png"class="highslide" onclick="return hs.expand(this)"><img src="https://www.meteology.gr/cam/loutraki/loutraki.png" width="700" height="450" border="0"></a></div></td>
     </tr>
 
@@ -1144,19 +1144,6 @@ function adjustSubmenuDirection() {
 
 window.addEventListener('DOMContentLoaded', adjustSubmenuDirection);
 
-// Refresh the Piraeus webcam image without relying on the browser cache.
-function refreshPeiraias() {
-  var image = document.getElementById('peiraias-img');
-  var link = document.getElementById('peiraias-link');
-  if (!image || !link) return;
-
-  var url = 'https://nikaia-davis.meteoclub.gr/peiraias.jpg?nocache=' + Date.now();
-  image.src = url;
-  link.href = url;
-}
-
-refreshPeiraias();
-setInterval(refreshPeiraias, 30000);
 </script>
 
 </body>
