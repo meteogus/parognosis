@@ -945,21 +945,9 @@ body {
 
 
     <tr>
-      <td><a href="https://stratus.meteo.noa.gr/forecast/safnwc/MTG/Latest_NWCSAF_AWS_IR_GR.png"class="highslide" onclick="return hs.expand(this)"><img src="https://stratus.meteo.noa.gr/forecast/safnwc/MTG/Latest_NWCSAF_AWS_IR_GR.png" width="700" height="600" border="0"></a></td>
-      <td><a href="https://maps.blitzortung.org/en/#6.01/38.46/25.288"target="_blank"><img src="https://www.blitzortung.org/Images/image_b_gr.png" width="700" height="600" border="0"></a></td>
-    </tr>
-
-
-
-
-    <tr>
       <td><a href="https://wetterzentrale.de/maps/BRAEU_0.png"class="highslide" onclick="return hs.expand(this)"><img src="https://wetterzentrale.de/maps/BRAEU_0.png" width="700" height="514" border="0"></a></td>
       <td><a href="https://meteocentre.com/analysis/map-surface.php?lang=en&map=greece&area=eur&size=standard"target="_blank"><img src="https://meteocentre.com/analysis/local/greece.gif" width="700" height="514" border="0"></a></td>
     </tr>
-
-
-
-
 
 
 
@@ -971,9 +959,16 @@ body {
       <img id="wetter3img1" src="" alt="Wetter3 Animation 06_27" width="700" height="510">
     </a>
   </td>
+
   <td>
-    <a href="https://www.wetter3.de/animation_dt.html" target="_blank" rel="noopener noreferrer">
-      <img id="wetter3img2" src="" alt="Wetter3 Animation 06_4" width="700" height="510">
+    <a href="https://maps.severe-weather.eu/lightning/" target="_blank" rel="noopener noreferrer">
+      <img
+        src="https://maps.severe-weather.eu/lightning/last/sfloc_greece_latest.webp"
+        alt="Lightning Activity Greece"
+        width="700"
+        border="0"
+        referrerpolicy="no-referrer"
+      />
     </a>
   </td>
 </tr>
@@ -982,22 +977,19 @@ body {
 function getAnimationCode() {
   const h = new Date().getUTCHours();
 
-  if (h < 4)  return "18"; // Before 00z is available
-  if (h < 10) return "00"; // 00z available
-  if (h < 16) return "06"; // 06z available
-  if (h < 22) return "12"; // 12z available
-  return "18";             // 18z available
+  if (h < 4)  return "18";
+  if (h < 10) return "00";
+  if (h < 16) return "06";
+  if (h < 22) return "12";
+  return "18";
 }
 
 const code = getAnimationCode();
 
-// Construct URLs for the two GIFs
 document.getElementById("wetter3img1").src =
   `https://www.wetter3.de/Animation_${code}_UTC/06_27.gif`;
-
-document.getElementById("wetter3img2").src =
-  `https://www.wetter3.de/Animation_${code}_UTC/06_4.gif`;
 </script>
+
 
 
 
